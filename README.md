@@ -24,6 +24,10 @@ Requirements:
 
 -GTA VI XBOX BUILD 1.0.2.1
 
+Installation:
+
+Place PetMenu.dll and PetMenu.ini in your mods folder where ViceHook.dll is located.
+
 Tested on LARP
 
 
