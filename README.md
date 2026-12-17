@@ -28,6 +28,8 @@ Installation:
 
 Place PetMenu.dll and PetMenu.ini in your mods folder where ViceHook.dll is located.
 
+Press F4 to open the menu
+
 Tested on LARP
 
 
